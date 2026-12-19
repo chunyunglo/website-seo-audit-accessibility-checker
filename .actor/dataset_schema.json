@@ -1,0 +1,157 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "status",
+        "example": "ok"
+      },
+      "url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "url",
+        "example": null
+      },
+      "category": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "category",
+        "example": null
+      },
+      "ruleId": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "ruleId",
+        "example": "no-issues"
+      },
+      "severity": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "severity",
+        "example": "info"
+      },
+      "priority": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "priority",
+        "example": null
+      },
+      "message": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "message",
+        "example": "No issues found in the selected checks."
+      },
+      "fix": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "fix",
+        "example": null
+      },
+      "occurrences": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "occurrences",
+        "example": null
+      },
+      "example": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "example",
+        "example": null
+      },
+      "pageScore": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "pageScore",
+        "example": 100
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "url",
+          "category",
+          "ruleId",
+          "severity",
+          "priority",
+          "message",
+          "fix",
+          "occurrences",
+          "example",
+          "pageScore"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "url": {
+            "label": "url"
+          },
+          "category": {
+            "label": "category"
+          },
+          "ruleId": {
+            "label": "ruleId"
+          },
+          "severity": {
+            "label": "severity"
+          },
+          "priority": {
+            "label": "priority"
+          },
+          "message": {
+            "label": "message"
+          },
+          "fix": {
+            "label": "fix"
+          },
+          "occurrences": {
+            "label": "occurrences"
+          },
+          "example": {
+            "label": "example"
+          },
+          "pageScore": {
+            "label": "pageScore"
+          }
+        }
+      }
+    }
+  }
+}
