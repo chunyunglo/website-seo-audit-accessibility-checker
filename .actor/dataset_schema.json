@@ -1,0 +1,113 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "description": "status",
+        "example": "ok"
+      },
+      "url": {
+        "description": "url",
+        "example": null
+      },
+      "category": {
+        "description": "category",
+        "example": null
+      },
+      "ruleId": {
+        "description": "ruleId",
+        "example": "no-issues"
+      },
+      "severity": {
+        "description": "severity",
+        "example": "info"
+      },
+      "priority": {
+        "description": "priority",
+        "example": null
+      },
+      "message": {
+        "description": "message",
+        "example": "No issues found in the selected checks."
+      },
+      "fix": {
+        "description": "fix",
+        "example": null
+      },
+      "occurrences": {
+        "description": "occurrences",
+        "example": null
+      },
+      "example": {
+        "description": "example",
+        "example": null
+      },
+      "pageScore": {
+        "description": "pageScore",
+        "example": 100
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "url",
+          "category",
+          "ruleId",
+          "severity",
+          "priority",
+          "message",
+          "fix",
+          "occurrences",
+          "example",
+          "pageScore"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "url": {
+            "label": "url"
+          },
+          "category": {
+            "label": "category"
+          },
+          "ruleId": {
+            "label": "ruleId"
+          },
+          "severity": {
+            "label": "severity"
+          },
+          "priority": {
+            "label": "priority"
+          },
+          "message": {
+            "label": "message"
+          },
+          "fix": {
+            "label": "fix"
+          },
+          "occurrences": {
+            "label": "occurrences"
+          },
+          "example": {
+            "label": "example"
+          },
+          "pageScore": {
+            "label": "pageScore"
+          }
+        }
+      }
+    }
+  }
+}

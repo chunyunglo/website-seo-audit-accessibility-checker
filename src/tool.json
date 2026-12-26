@@ -1,0 +1,50 @@
+{
+  "name": "website-seo-audit-accessibility-checker",
+  "description": "Audit one web page (URL or pasted HTML) for SEO, accessibility, performance and security issues and get a prioritized list of fixes with a 0-100 page score.",
+  "pricing": {
+    "event": "page-audit",
+    "title": "Page audited",
+    "usd": 0.01,
+    "per": "row"
+  },
+  "input": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "title": "Page URL",
+        "type": "string",
+        "description": "Public http or https URL of the single page to audit (max 2000 characters). If HTML is also provided, nothing is fetched and this URL is only used as the page address for HTTPS and mixed-content checks."
+      },
+      "html": {
+        "title": "HTML (optional)",
+        "type": "string",
+        "description": "Raw HTML of the page to audit (max 2,000,000 characters). Leave empty to fetch the URL instead. Response-header checks only run when the page is fetched from the URL."
+      },
+      "category": {
+        "title": "Category filter",
+        "type": "string",
+        "enum": [
+          "all",
+          "seo",
+          "accessibility",
+          "performance",
+          "security"
+        ],
+        "default": "all",
+        "description": "Return only issues of this category. Use all for every category."
+      },
+      "minSeverity": {
+        "title": "Minimum severity",
+        "type": "string",
+        "enum": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "default": "low",
+        "description": "Return only issues at or above this severity. low returns everything, high returns only the most serious issues."
+      }
+    },
+    "required": []
+  }
+}
