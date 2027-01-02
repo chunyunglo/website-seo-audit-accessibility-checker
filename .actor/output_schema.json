@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of Website SEO Audit & Accessibility Checker",
+  "description": "Audit one web page (URL or pasted HTML) for SEO, accessibility, performance and security issues and get a prioritized list of fixes with a 0-100 page score.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per processed input",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

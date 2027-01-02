@@ -1,0 +1,50 @@
+{
+  "title": "Website SEO Audit & Accessibility Checker",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "url": {
+      "title": "Page URL",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Public http or https URL of the single page to audit (max 2000 characters). If HTML is also provided, nothing is fetched and this URL is only used as the page address for HTTPS and mixed-content checks.",
+      "prefill": "https://example.com/"
+    },
+    "html": {
+      "title": "HTML (optional)",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Raw HTML of the page to audit (max 2,000,000 characters). Leave empty to fetch the URL instead. Response-header checks only run when the page is fetched from the URL.",
+      "prefill": "<html><head><title>Demo</title></head><body><h1>Demo</h1><img src='logo.png'></body></html>"
+    },
+    "category": {
+      "title": "Category filter",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "all",
+        "seo",
+        "accessibility",
+        "performance",
+        "security"
+      ],
+      "default": "all",
+      "prefill": "all",
+      "description": "Return only issues of this category. Use all for every category."
+    },
+    "minSeverity": {
+      "title": "Minimum severity",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "default": "low",
+      "prefill": "low",
+      "description": "Return only issues at or above this severity. low returns everything, high returns only the most serious issues."
+    }
+  },
+  "required": []
+}
